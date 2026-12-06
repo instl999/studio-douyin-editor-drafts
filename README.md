@@ -5,7 +5,7 @@
 
 Turns Chinese scripts into editable Jianying Pro drafts with storyboards, voice-over, images and captions.
 
-Related projects: [studio-douyin-comic-carousel](https://github.com/instl999/studio-douyin-comic-carousel) · [studio-paper-collage-explainer](https://github.com/instl999/studio-paper-collage-explainer) · [douyin-spongebob-economics-tool](https://github.com/instl999/douyin-spongebob-economics-tool)
+Related projects: [studio-douyin-comic-carousel](https://github.com/instl999/studio-douyin-comic-carousel) · [studio-paper-collage-explainer](https://github.com/instl999/studio-paper-collage-explainer)
 
 <!-- repository-catalog:end -->
 
