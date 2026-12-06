@@ -5,7 +5,7 @@
 
 Turns Chinese scripts into editable Jianying Pro drafts with storyboards, voice-over, images and captions.
 
-Related projects: [douyin-carousel-generator](https://github.com/instl999/douyin-carousel-generator) · [douyin-paper-video-maker](https://github.com/instl999/douyin-paper-video-maker) · [douyin-spongebob-economics-tool](https://github.com/instl999/douyin-spongebob-economics-tool)
+Related projects: [studio-douyin-comic-carousel](https://github.com/instl999/studio-douyin-comic-carousel) · [studio-paper-collage-explainer](https://github.com/instl999/studio-paper-collage-explainer) · [douyin-spongebob-economics-tool](https://github.com/instl999/douyin-spongebob-economics-tool)
 
 <!-- repository-catalog:end -->
 
@@ -26,7 +26,7 @@ It produces a **draft, not a finished video** — every asset and keyframe sits 
 ## Sixty-second start
 
 ```powershell
-git clone https://github.com/instl999/douyin-daodaoshou-tool.git
+git clone https://github.com/instl999/studio-douyin-editor-drafts.git
 Set-Location .\douyin-daodaoshou-tool
 python -m pip install -r requirements.txt
 Copy-Item .env.example .env
